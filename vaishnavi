@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Your Name</h1>
+        <p>Web Developer | Student | Designer</p>
+    </header>
+
+    <section class="about">
+        <h2>About Me</h2>
+        <p>
+            Write something about yourself here. Example:  
+            I am a passionate student learning web development and technology. 
+            I enjoy creating websites and exploring new skills.
+        </p>
+    </section>
+
+    <section class="skills">
+        <h2>My Skills</h2>
+        <ul>
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>JavaScript</li>
+            <li>Python</li>
+            <li>MS Office</li>
+        </ul>
+    </section>
+
+    <section class="projects">
+        <h2>Projects</h2>
+
+        <div class="project-card">
+            <h3>Project 1</h3>
+            <p>Description of your project. Example: A calculator built using HTML, CSS, JS.</p>
+        </div>
+
+        <div class="project-card">
+            <h3>Project 2</h3>
+            <p>Description of your project. Example: Student dashboard made in Excel.</p>
+        </div>
+    </section>
+
+    <section class="contact">
+        <h2>Contact Me</h2>
+        <p>Email: yourmail@gmail.com</p>
+        <p>LinkedIn: linkedin.com/in/yourprofile</p>
+    </section>
+
+    <footer>
+        <p>© 2025 Your Name. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
